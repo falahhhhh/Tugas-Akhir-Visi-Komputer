@@ -1,0 +1,1 @@
+Salin dari Google Drive: perbandingan_model.csv, results.png, confusion_matrix.png, PR_curve.png (boleh diberi nama berbeda, mis. yolov8n_confusion_matrix.png)
